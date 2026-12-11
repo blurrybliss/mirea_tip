@@ -1,42 +1,10 @@
-# Binaries
+bin/
 *.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
-# Test binary, built with `go test -c`
 *.test
-
-# Output of the go coverage tool
-*.out
+*.prof
 coverage.out
-
-# Dependency directories
-vendor/
-
-# IDE
+coverage.html
+.env
 .idea/
 .vscode/
-*.swp
-*.swo
-
-# OS
 .DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env
-
-# Build output
-bin/
-dist/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
